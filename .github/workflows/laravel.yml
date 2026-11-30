@@ -15,10 +15,10 @@ jobs:
       - name: Checkout source
         uses: actions/checkout@v4
 
-      - name: Setup PHP 8.2
+      - name: Setup PHP 8.3
         uses: shivammathur/setup-php@v2
         with:
-          php-version: '8.2'
+          php-version: '8.3'
           extensions: mbstring, pdo_mysql, sqlite3, bcmath, gd, intl, zip, curl, dom, fileinfo, openssl, tokenizer, xml
           coverage: none
 
